@@ -79,7 +79,7 @@ GEM
     prism (2.1.0)
     prometheus-client (5.0.0)
       base64
-    puma (8.1.4)
+    puma (8.2.0)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
